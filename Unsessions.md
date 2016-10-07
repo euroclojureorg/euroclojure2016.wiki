@@ -3,8 +3,10 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 * When: Tuesday October 25th, 7-10 pm (1 hour slots)
 * Where: TBD
 
-Use this template to propose an unsession
 ---
+
+## Template
+
 
 <a name="anchor"/>
 ## Title
@@ -12,6 +14,7 @@ Use this template to propose an unsession
 * **Hosted by:** ...
 * **Description:** ...
 * **Interest:** Add your ID here if interested
+
 ---
 
 ## Proposals
