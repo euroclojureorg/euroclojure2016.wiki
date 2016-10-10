@@ -53,3 +53,10 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 * **Hosted by:** @suprematic
 * **Description:** Although core.async provides a solid foundation for asynchronous applications, our experience shows that there is a need in higher level system building blocks. The gen_server equivalent is used to serialize sync/async access to state and ensure that possibly inconsistent state data will be discarded in case of a crash. Process linking/monitoring improves crash/error propagation and supervision covers recovery.
 * **Interest:**
+
+<a name="cursive"/>
+## Cursive
+
+* **Hosted by:** Colin Fleming
+* **Description:** [Cursive](https://cursive-ide.com) is a Clojure development plugin to IntelliJ. Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
+* **Interest:**
