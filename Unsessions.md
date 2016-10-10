@@ -19,6 +19,13 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 ## Proposals
 
+<a name="(defray impure amusement)"/>
+### Clojure comedy
+
+* **Hosted by:** @raymcdermott
+* **Description:** With LISP, McCarthy made a shocking attempt to remove all jokes from LISP with defun. Clojure went one step further with defn and there is literally no fun in the language. This is the correct use of literally. Please come along to be subjected to more of this and similar nonsense.
+* **Interest:**
+
 <a name="debugging"/>
 ### Why programs fail?
 
