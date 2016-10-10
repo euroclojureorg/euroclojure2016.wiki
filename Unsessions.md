@@ -55,7 +55,7 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 * **Interest:**
 
 <a name="cursive"/>
-## Cursive
+### Cursive
 
 * **Hosted by:** Colin Fleming
 * **Description:** [Cursive](https://cursive-ide.com) is a Clojure development plugin to IntelliJ. Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
