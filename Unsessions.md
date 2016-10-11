@@ -24,14 +24,14 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** @raymcdermott
 * **Description:** With LISP, McCarthy made a shocking attempt to remove all jokes from LISP with defun. Clojure went one step further with defn and there is literally no fun in the language. This is the correct use of literally. Please come along to be subjected to more of this and similar nonsense.
-* **Interest:** @conan @fjsousa
+* **Interest:** @conan @fjsousa @sassela
 
 <a name="debugging"/>
 ### Why programs fail?
 
 * **Hosted by:** @danskarda
 * **Description:** A follow-up to talk [Debugging with the Scientific Method](https://www.youtube.com/watch?v=FihU5JxmnBg) by Stuart Halloway. How do you debug Clojure? What tools do you use? Anything from hammock driven debugging to Bret Victor or Andreas Zeller, from best practices to production horror stories and alien debugging technology you miss in your tools.  
-* **Interest:** @almegren @tomasd @fjsousa
+* **Interest:** @almegren @tomasd @fjsousa @sassela
 
 <a name="clojure-meetups"/>
 ### How to organize local Clojure community
@@ -59,4 +59,4 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** Colin Fleming
 * **Description:** [Cursive](https://cursive-ide.com) is a Clojure development plugin to IntelliJ. Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
-* **Interest:** @rarous @danskarda @almegren @conan @tomasd
+* **Interest:** @rarous @danskarda @almegren @conan @tomasd @sassela
