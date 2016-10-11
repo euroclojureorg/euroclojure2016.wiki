@@ -24,7 +24,7 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** @raymcdermott
 * **Description:** With LISP, McCarthy made a shocking attempt to remove all jokes from LISP with defun. Clojure went one step further with defn and there is literally no fun in the language. This is the correct use of literally. Please come along to be subjected to more of this and similar nonsense.
-* **Interest:**
+* **Interest:** @conan
 
 <a name="debugging"/>
 ### Why programs fail?
@@ -59,4 +59,4 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** Colin Fleming
 * **Description:** [Cursive](https://cursive-ide.com) is a Clojure development plugin to IntelliJ. Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
-* **Interest:** @rarous @danskarda @almegren
+* **Interest:** @rarous @danskarda @almegren @conan
