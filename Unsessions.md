@@ -24,14 +24,14 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** @raymcdermott
 * **Description:** With LISP, McCarthy made a shocking attempt to remove all jokes from LISP with defun. Clojure went one step further with defn and there is literally no fun in the language. This is the correct use of literally. Please come along to be subjected to more of this and similar nonsense.
-* **Interest:** @conan
+* **Interest:** @conan @fjsousa
 
 <a name="debugging"/>
 ### Why programs fail?
 
 * **Hosted by:** @danskarda
 * **Description:** A follow-up to talk [Debugging with the Scientific Method](https://www.youtube.com/watch?v=FihU5JxmnBg) by Stuart Halloway. How do you debug Clojure? What tools do you use? Anything from hammock driven debugging to Bret Victor or Andreas Zeller, from best practices to production horror stories and alien debugging technology you miss in your tools.  
-* **Interest:** @almegren @tomasd
+* **Interest:** @almegren @tomasd @fjsousa
 
 <a name="clojure-meetups"/>
 ### How to organize local Clojure community
@@ -52,7 +52,7 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** @suprematic
 * **Description:** Although core.async provides a solid foundation for asynchronous applications, our experience shows that there is a need in higher level system building blocks. The gen_server equivalent is used to serialize sync/async access to state and ensure that possibly inconsistent state data will be discarded in case of a crash. Process linking/monitoring improves crash/error propagation and supervision covers recovery.
-* **Interest:** @danskarda @tomasd
+* **Interest:** @danskarda @tomasd @fjsousa
 
 <a name="cursive"/>
 ### Cursive
