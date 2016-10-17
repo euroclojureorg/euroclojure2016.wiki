@@ -24,14 +24,14 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** @raymcdermott
 * **Description:** With LISP, McCarthy made a shocking attempt to remove all jokes from LISP with defun. Clojure went one step further with defn and there is literally no fun in the language. This is the correct use of literally. Please come along to be subjected to more of this and similar nonsense. I only have 10-15 mins of material so the session can be squeezed between the others.
-* **Interest:** @conan @fjsousa @sassela @kristofsajdak @vijaykiran
+* **Interest:** @conan @fjsousa @sassela @kristofsajdak @vijaykiran @fdelisi
 
 <a name="debugging"/>
 ### Why programs fail?
 
 * **Hosted by:** @danskarda
 * **Description:** A follow-up to talk [Debugging with the Scientific Method](https://www.youtube.com/watch?v=FihU5JxmnBg) by Stuart Halloway. How do you debug Clojure? What tools do you use? Anything from hammock driven debugging to Bret Victor or Andreas Zeller, from best practices to production horror stories and alien debugging technology you miss in your tools.  
-* **Interest:** @almegren @tomasd @fjsousa @sassela @hantuzun
+* **Interest:** @almegren @tomasd @fjsousa @sassela @hantuzun @fdelisi
 
 <a name="clojure-meetups"/>
 ### How to organize local Clojure community
@@ -59,11 +59,11 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** Colin Fleming
 * **Description:** [Cursive](https://cursive-ide.com) is a Clojure development plugin to IntelliJ. Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
-* **Interest:** @rarous @danskarda @almegren @conan @tomasd @sassela @raymcdermott @alexanderkiel @kristofsajdak
+* **Interest:** @rarous @danskarda @almegren @conan @tomasd @sassela @raymcdermott @alexanderkiel @kristofsajdak @fdelisi
 
 <a name="rest"/>
 ## Clojure Rest interfaces
 
 * **Hosted by:** ... Philipp Meier
 * **Description:** ... We've got quite a couple of libraries to implement "restful" web apis. As the maintainer of liberator, but using compojure-api, yada and also "plain" pedestal, I'd love talk with you about the state of the ecosphere, where we can improve and what is missing: HTTP/2, Websockets, GraphQL is coming and deserves some thoughts on how to be integrated. Come along and REST a little with us.
-* **Interest:** @janherich
+* **Interest:** @janherich @fdelisi
