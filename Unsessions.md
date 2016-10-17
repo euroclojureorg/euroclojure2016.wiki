@@ -31,14 +31,14 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** @danskarda
 * **Description:** A follow-up to talk [Debugging with the Scientific Method](https://www.youtube.com/watch?v=FihU5JxmnBg) by Stuart Halloway. How do you debug Clojure? What tools do you use? Anything from hammock driven debugging to Bret Victor or Andreas Zeller, from best practices to production horror stories and alien debugging technology you miss in your tools.  
-* **Interest:** @almegren @tomasd @fjsousa @sassela
+* **Interest:** @almegren @tomasd @fjsousa @sassela @hantuzun
 
 <a name="clojure-meetups"/>
 ### How to organize local Clojure community
 
 * **Hosted by:** @danskarda
 * **Description:** Share your experience / get inspired how to organize local Clojure meetup / functional programming community. How do you organize a meetup and local community? How do you grow it?
-* **Interest:** 
+* **Interest:** @hantuzun 
 
 <a name="clojure-central-europe"/>
 ### Clojure in Central Europe
