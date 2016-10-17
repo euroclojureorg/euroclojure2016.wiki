@@ -60,3 +60,10 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 * **Hosted by:** Colin Fleming
 * **Description:** [Cursive](https://cursive-ide.com) is a Clojure development plugin to IntelliJ. Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
 * **Interest:** @rarous @danskarda @almegren @conan @tomasd @sassela @raymcdermott @alexanderkiel @kristofsajdak
+
+<a name="rest"/>
+## Clojure Rest interfaces
+
+* **Hosted by:** ... Philipp Meier
+* **Description:** ... We've got quite a couple of libraries to implement "restful" web apis. As the maintainer of liberator, but using compojure-api, yada and also "plain" pedestal, I'd love talk with you about the state of the ecosphere, where we can improve and what is missing: HTTP/2, Websockets, GraphQL is coming and deserves some thoughts on how to be integrated. Come along and REST a little with us.
+* **Interest:** Add your ID here if interested
