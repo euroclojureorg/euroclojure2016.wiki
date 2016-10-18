@@ -66,4 +66,4 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** ... Philipp Meier
 * **Description:** ... We've got quite a couple of libraries to implement "restful" web apis. As the maintainer of liberator, but using compojure-api, yada and also "plain" pedestal, I'd love talk with you about the state of the ecosphere, where we can improve and what is missing: HTTP/2, Websockets, GraphQL is coming and deserves some thoughts on how to be integrated. Come along and REST a little with us.
-* **Interest:** @janherich @fdelisi @jehrhardt @nhat
+* **Interest:** @janherich @fdelisi @jehrhardt @nhat @almegren
