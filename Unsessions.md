@@ -31,7 +31,7 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** @danskarda
 * **Description:** A follow-up to talk [Debugging with the Scientific Method](https://www.youtube.com/watch?v=FihU5JxmnBg) by Stuart Halloway. How do you debug Clojure? What tools do you use? Anything from hammock driven debugging to Bret Victor or Andreas Zeller, from best practices to production horror stories and alien debugging technology you miss in your tools.  
-* **Interest:** @almegren @tomasd @fjsousa @sassela @hantuzun @fdelisi @shinych
+* **Interest:** @almegren @tomasd @fjsousa @sassela @hantuzun @fdelisi @shinych @sbelak
 
 <a name="clojure-meetups"/>
 ### How to organize local Clojure community
@@ -45,14 +45,14 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** @danskarda
 * **Description:** Writing Clojure for a living in Central Europe.
-* **Interest:** @tomasd @janherich
+* **Interest:** @tomasd @janherich @sbelak
 
 <a name="otplike"/>
 ### [otplike](https://github.com/suprematic/otplike) - Erlang/OTP like processes and behaviours on top of core.async
 
 * **Hosted by:** @suprematic
 * **Description:** Although core.async provides a solid foundation for asynchronous applications, our experience shows that there is a need in higher level system building blocks. The gen_server equivalent is used to serialize sync/async access to state and ensure that possibly inconsistent state data will be discarded in case of a crash. Process linking/monitoring improves crash/error propagation and supervision covers recovery.
-* **Interest:** @danskarda @tomasd @fjsousa @janherich @shinych
+* **Interest:** @danskarda @tomasd @fjsousa @janherich @shinych @sbelak
 
 <a name="cursive"/>
 ### Cursive
