@@ -73,4 +73,4 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** Dave Liepmann (@daveliepmann)
 * **Description:** Clojure's machine-learning library ecosystem is growing, and Clojure is being used to build all sorts of exciting expert systems. Let's talk about our experiences applying Clojure to data science, problems in academia, natural language processing, machine learning, and that dreaded, misunderstood, winter-inducing term: artificial intelligence.
-* **Interest:** @vijaykiran @nonaryr @blueberry
+* **Interest:** @vijaykiran @nonaryr @blueberry @ddosic
