@@ -66,11 +66,11 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** ... Philipp Meier
 * **Description:** ... We've got quite a couple of libraries to implement "restful" web apis. As the maintainer of liberator, but using compojure-api, yada and also "plain" pedestal, I'd love talk with you about the state of the ecosphere, where we can improve and what is missing: HTTP/2, Websockets, GraphQL is coming and deserves some thoughts on how to be integrated. Come along and REST a little with us.
-* **Interest:** @janherich @fdelisi @jehrhardt @nhat @almegren @daveliepmann @alexanderkiel
+* **Interest:** @janherich @fdelisi @jehrhardt @nhat @almegren @daveliepmann @alexanderkiel @adrienhaxaire
 
 <a name="ai"/>
 ## Machine learning and data science in Clojure
 
 * **Hosted by:** Dave Liepmann (@daveliepmann)
 * **Description:** Clojure's machine-learning library ecosystem is growing, and Clojure is being used to build all sorts of exciting expert systems. Let's talk about our experiences applying Clojure to data science, problems in academia, natural language processing, machine learning, and that dreaded, misunderstood, winter-inducing term: artificial intelligence.
-* **Interest:** @vijaykiran @nonaryr @blueberry @ddosic @alexanderkiel
+* **Interest:** @vijaykiran @nonaryr @blueberry @ddosic @alexanderkiel @adrienhaxaire
