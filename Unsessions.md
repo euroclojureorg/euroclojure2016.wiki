@@ -38,21 +38,21 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** @danskarda
 * **Description:** Share your experience / get inspired how to organize local Clojure meetup / functional programming community. How do you organize a meetup and local community? How do you grow it?
-* **Interest:** @hantuzun @janherich
+* **Interest:** @hantuzun @janherich @ordnungswidrig
 
 <a name="clojure-central-europe"/>
 ### Clojure in Central Europe
 
 * **Hosted by:** @danskarda
 * **Description:** Writing Clojure for a living in Central Europe.
-* **Interest:** @tomasd @janherich @sbelak @daveliepmann
+* **Interest:** @tomasd @janherich @sbelak @daveliepmann @ordnungswidrig
 
 <a name="otplike"/>
 ### [otplike](https://github.com/suprematic/otplike) - Erlang/OTP like processes and behaviours on top of core.async
 
 * **Hosted by:** @suprematic
 * **Description:** Although core.async provides a solid foundation for asynchronous applications, our experience shows that there is a need in higher level system building blocks. The gen_server equivalent is used to serialize sync/async access to state and ensure that possibly inconsistent state data will be discarded in case of a crash. Process linking/monitoring improves crash/error propagation and supervision covers recovery.
-* **Interest:** @danskarda @tomasd @fjsousa @janherich @shinych @sbelak
+* **Interest:** @danskarda @tomasd @fjsousa @janherich @shinych @sbelak @ordnungswidrig
 
 <a name="cursive"/>
 ### Cursive
