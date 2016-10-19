@@ -38,7 +38,7 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** @danskarda
 * **Description:** Share your experience / get inspired how to organize local Clojure meetup / functional programming community. How do you organize a meetup and local community? How do you grow it?
-* **Interest:** @hantuzun @janherich @ordnungswidrig @katox
+* **Interest:** @hantuzun @janherich @ordnungswidrig @katox @daslu
 
 <a name="clojure-central-europe"/>
 ### Clojure in Central Europe
@@ -73,4 +73,4 @@ This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions 
 
 * **Hosted by:** Dave Liepmann (@daveliepmann)
 * **Description:** Clojure's machine-learning library ecosystem is growing, and Clojure is being used to build all sorts of exciting expert systems. Let's talk about our experiences applying Clojure to data science, problems in academia, natural language processing, machine learning, and that dreaded, misunderstood, winter-inducing term: artificial intelligence.
-* **Interest:** @vijaykiran @nonaryr @blueberry @ddosic @alexanderkiel @adrienhaxaire
+* **Interest:** @vijaykiran @nonaryr @blueberry @ddosic @alexanderkiel @adrienhaxaire @daslu
