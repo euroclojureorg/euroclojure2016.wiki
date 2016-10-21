@@ -1,7 +1,19 @@
-This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions give you the opportunity to propose your own topics and find others with similar interests. We'll have several spaces available at the conference hotel on the night of Oct 25th.
+This wiki page is for suggestions for EuroClojure 2016 "Unsessions". Unsessions give you the opportunity to propose your own topics and find others with similar interests. We'll have several spaces available at the conference venue on the night of Oct 25th.
 
-* When: Tuesday October 25th, 8-11 pm (1 hour slots)
-* Where: Old Market Hall (balcony area)
+* When: Tuesday October 25th, 8-11 pm 
+* Where: Old Market Hall (Conference venue)
+* Equipment: 2 LCD TV will be available in both balcony session areas
+* Refreshments: Beer, wine, soda will be complimentary
+
+## Schedule
+
+PLEASE DO NOT CHANGE - email events@cognitect.com
+
+| Time | Balcony Area 1 | Balcony Area 2 | Ground Floor |
+|--:|:--:|:--:|:--:|
+|8:00 pm| [optlike](#otplike) | 8:00-8:30 [How to organize local Clojure community](#clojure-meetups)<br/> 8:30-9:00 [Clojure in Central Europe](#clojure-central-europe) | 8:00-8:30 [Clojure Comedy](#clojure-comedy) <br/> 8:30-9:00 Games!|
+|9:00 pm| [Cursive](#cursive) | [Why Programs Fail](#debugging) | Games!| 
+|10:00 pm| [Clojure REST](#rest) | [Machine Learning](#ai) | Games! |
 
 ---
 
