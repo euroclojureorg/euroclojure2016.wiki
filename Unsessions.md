@@ -11,7 +11,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 | Time | Balcony Area 1 | Balcony Area 2 | Ground Floor |
 |--:|:--:|:--:|:--:|
-|8:00 pm| [optlike](#otplike) | 8:00-8:30 [How to organize local Clojure community](#clojure-meetups)<br/> 8:30-9:00 [Clojure in Central Europe](#clojure-central-europe) | 8:00-8:30 [Clojure Comedy](#clojure-comedy) <br/> 8:30-9:00 Games!|
+|8:00 pm| [otplike](#otplike) | 8:00-8:30 [How to organize local Clojure community](#clojure-meetups)<br/> 8:30-9:00 [Clojure in Central Europe](#clojure-central-europe) | 8:00-8:30 [Clojure Comedy](#clojure-comedy) <br/> 8:30-9:00 Games!|
 |9:00 pm| [Cursive](#cursive) | [Why Programs Fail](#debugging) | Games!| 
 |10:00 pm| [Clojure REST](#rest) | [Machine Learning](#ai) | Games! |
 
