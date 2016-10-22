@@ -85,4 +85,4 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 * **Hosted by:** Dave Liepmann (@daveliepmann)
 * **Description:** Clojure's machine-learning library ecosystem is growing, and Clojure is being used to build all sorts of exciting expert systems. Let's talk about our experiences applying Clojure to data science, problems in academia, natural language processing, machine learning, and that dreaded, misunderstood, winter-inducing term: artificial intelligence.
-* **Interest:** @vijaykiran @nonaryr @blueberry @ddosic @alexanderkiel @adrienhaxaire @daslu @nvlass @mi-mina @lorthos
+* **Interest:** @vijaykiran @nonaryr @blueberry @ddosic @alexanderkiel @adrienhaxaire @daslu @nvlass @mi-mina @lorthos @jackrusher
