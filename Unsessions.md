@@ -64,7 +64,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 * **Hosted by:** @suprematic
 * **Description:** Although core.async provides a solid foundation for asynchronous applications, our experience shows that there is a need in higher level system building blocks. The gen_server equivalent is used to serialize sync/async access to state and ensure that possibly inconsistent state data will be discarded in case of a crash. Process linking/monitoring improves crash/error propagation and supervision covers recovery.
-* **Interest:** @danskarda @tomasd @fjsousa @janherich @shinych @sbelak @ordnungswidrig @katox @nvlass @jtrtik @aav
+* **Interest:** @danskarda @tomasd @fjsousa @janherich @shinych @sbelak @ordnungswidrig @katox @nvlass @jtrtik @aav @bbonev
 
 <a name="cursive"/>
 ### Cursive
@@ -85,4 +85,4 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 * **Hosted by:** Dave Liepmann (@daveliepmann)
 * **Description:** Clojure's machine-learning library ecosystem is growing, and Clojure is being used to build all sorts of exciting expert systems. Let's talk about our experiences applying Clojure to data science, problems in academia, natural language processing, machine learning, and that dreaded, misunderstood, winter-inducing term: artificial intelligence.
-* **Interest:** @vijaykiran @nonaryr @blueberry @ddosic @alexanderkiel @adrienhaxaire @daslu @nvlass @mi-mina @lorthos @jackrusher @gigasquid @sbelak
+* **Interest:** @vijaykiran @nonaryr @blueberry @ddosic @alexanderkiel @adrienhaxaire @daslu @nvlass @mi-mina @lorthos @jackrusher @gigasquid @sbelak @bbonev
