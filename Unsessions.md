@@ -43,7 +43,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 * **Hosted by:** @danskarda
 * **Description:** A follow-up to talk [Debugging with the Scientific Method](https://www.youtube.com/watch?v=FihU5JxmnBg) by Stuart Halloway. How do you debug Clojure? What tools do you use? Anything from hammock driven debugging to Bret Victor or Andreas Zeller, from best practices to production horror stories and alien debugging technology you miss in your tools.  
-* **Interest:** @almegren @tomasd @fjsousa @sassela @hantuzun @fdelisi @shinych @sbelak @katox @jtrtik
+* **Interest:** @almegren @tomasd @fjsousa @sassela @hantuzun @fdelisi @shinych @sbelak @katox @jtrtik @vojta
 
 <a name="clojure-meetups"/>
 ### How to organize local Clojure community
@@ -57,7 +57,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 * **Hosted by:** @danskarda
 * **Description:** Writing Clojure for a living in Central Europe.
-* **Interest:** @tomasd @janherich @sbelak @daveliepmann @ordnungswidrig
+* **Interest:** @tomasd @janherich @sbelak @daveliepmann @ordnungswidrig @vojta
 
 <a name="otplike"/>
 ### [otplike](https://github.com/suprematic/otplike) - Erlang/OTP like processes and behaviours on top of core.async
@@ -85,4 +85,4 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 * **Hosted by:** Dave Liepmann (@daveliepmann)
 * **Description:** Clojure's machine-learning library ecosystem is growing, and Clojure is being used to build all sorts of exciting expert systems. Let's talk about our experiences applying Clojure to data science, problems in academia, natural language processing, machine learning, and that dreaded, misunderstood, winter-inducing term: artificial intelligence.
-* **Interest:** @vijaykiran @nonaryr @blueberry @ddosic @alexanderkiel @adrienhaxaire @daslu @nvlass @mi-mina @lorthos @jackrusher @gigasquid @sbelak @bbonev
+* **Interest:** @vijaykiran @nonaryr @blueberry @ddosic @alexanderkiel @adrienhaxaire @daslu @nvlass @mi-mina @lorthos @jackrusher @gigasquid @sbelak @bbonev @vojta
