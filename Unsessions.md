@@ -36,7 +36,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 * **Hosted by:** @raymcdermott
 * **Description:** With LISP, McCarthy made a shocking attempt to remove all jokes from LISP with defun. Clojure went one step further with defn and there is literally no fun in the language. This is the correct use of literally. Please come along to be subjected to more of this and similar nonsense. I only have 10-15 mins of material so the session can be squeezed between the others.
-* **Interest:** @conan @fjsousa @sassela @kristofsajdak @vijaykiran @fdelisi @nhat @adrienhaxaire
+* **Interest:** @conan @fjsousa @sassela @kristofsajdak @vijaykiran @fdelisi @nhat @adrienhaxaire @jarcane
 
 <a name="debugging"/>
 ### Why programs fail?
